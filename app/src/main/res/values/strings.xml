@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Borde Inferior</string>
+    <string name="permission_required">Se requiere permiso de superposición</string>
+    <string name="service_running">Servicio activo</string>
+    <string name="service_stopped">Servicio detenido</string>
+</resources>
